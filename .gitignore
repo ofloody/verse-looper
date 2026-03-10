@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Frontend build
+frontend/build/
+
+# Backend output
+backend/output/
+__pycache__/
+*.pyc
+
+# Python venv
+backend/venv/
+
+# Misc
+.DS_Store
+.env
+.env.local
+*.log
